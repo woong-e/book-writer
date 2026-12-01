@@ -16,7 +16,8 @@ citation_verification_      ──┘      (18개 검증 DOI + 산재통계/법�
 02-WIKIDOCS-FORMAT.md       ────▶    (industrial-safety + WikiDocs 템플릿)        ▼  (SendMessage P2P 직접 소통)                   - 스킬 안티패턴 감사
                                                                                researcher(Opus) ➔ chapter-writer(Opus)             │
                                                                                  ➔ [fact|tech|structure] 병렬(Read-Only)           ▼
-                                                                                 ➔ proofreader(Sonnet) ➔ chapter-reviewer(Opus)   dist/wikidocs/01~08/
+                                                                                 ➔ proofreader(Sonnet) ➔ chapter-reviewer(Opus)   TOC.md + pages/*.md
+                                                                                                                                   ➔ git push (WikiDocs 자동 반영)
 ```
 
 ---
@@ -37,4 +38,4 @@ citation_verification_      ──┘      (18개 검증 DOI + 산재통계/법�
 1. **`researcher` (Opus)** ➔ `book-outline.md` 제X장의 검증 DOI 3~4편과 기업 실증 사례를 심층 확장해 `research/chapter-0X-notes.md` 작성 후 `chapter-writer`에게 `SendMessage` 직송.
 2. **`chapter-writer` (Opus)** ➔ 리서치 노트와 위키독스 템플릿을 결합해 대목차(`0X`) 및 소목차(`0X-1`~`0X-4`) 초고를 작성하고 3인 병렬 검토단에 P2P 검토 요청.
 3. **읽기 전용 5인 방어선 (`fact-checker` · `tech-reviewer` · `structure-reviewer` · `proofreader` · `chapter-reviewer`)** ➔ `docs/verified-facts.md` 대조, 아키텍처·코드 무결성, `decision-log.md` 중복 방지 준수, 한국어 AI 티 제거 윤문을 거쳐 `status: approved` 도장 부여.
-4. **기계적 게이트 및 위키독스 출력** ➔ `python scripts/crosscheck.py chapter-0X` 및 `python scripts/verify.py` 통과 후 `03-compile` 모드로 위키독스 업로드용 마크다운 번들(`dist/wikidocs/`) 생성.
+4. **기계적 게이트 및 WikiDocs 자동 배포** ➔ `python scripts/crosscheck.py chapter-0X` 및 `python scripts/verify.py` 통과 후 승인된 대목차·소목차 마크다운을 루트 [`TOC.md`](TOC.md)와 [`pages/`](pages/) 디렉토리에 반영하고 `git push`하면 **WikiDocs에 자동 동기화**된다.
