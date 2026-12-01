@@ -1,0 +1,167 @@
+{
+  "verified": [
+    {
+      "chapter": "Ch1",
+      "doi": "10.1016/j.ssci.2018.06.012",
+      "authors": "Badri, A. et al.",
+      "year": 2018,
+      "title": "Occupational health and safety in the industry 4.0 era: A cause for major concern?",
+      "venue": "Safety Science",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch1",
+      "doi": "10.1016/j.ssci.2022.105802",
+      "authors": "Zorzenon, R. et al.",
+      "year": 2022,
+      "title": "What is the potential impact of industry 4.0 on health and safety at work?",
+      "venue": "Safety Science",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch2",
+      "doi": "10.3390/app13074598",
+      "authors": "Park, J. et al.",
+      "year": 2023,
+      "title": "Human-Focused Digital Twin Applications for Occupational Safety and Health in Workplaces: A Brief Survey and Research Directions",
+      "venue": "Applied Sciences",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch2",
+      "doi": "10.3390/s24154993",
+      "authors": "Formisano, F. et al.",
+      "year": 2024,
+      "title": "Wearable Sensor Node for Safety Improvement in Workplaces: Technology Assessment in a Simulated Environment",
+      "venue": "Sensors",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch3",
+      "doi": "10.1109/JSEN.2024.3496905",
+      "authors": "Scholz, C. et al.",
+      "year": 2025,
+      "title": "Sensor-Enabled Safety Systems for Human–Robot Collaboration: A Review",
+      "venue": "IEEE Sensors Journal",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch3",
+      "doi": "10.1016/j.ssci.2023.106313",
+      "authors": "Giallanza, A. et al.",
+      "year": 2024,
+      "title": "Occupational health and safety issues in human-robot collaboration: State of the art and open challenges",
+      "venue": "Safety Science",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch3",
+      "doi": "10.1145/3570731",
+      "authors": "Robinson, N. et al.",
+      "year": 2023,
+      "title": "Robotic Vision for Human-Robot Interaction and Collaboration: A Survey and Systematic Review",
+      "venue": "ACM Transactions on Human-Robot Interaction",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch4",
+      "doi": "10.1016/j.autcon.2023.105227",
+      "authors": "Kulinan, A. et al.",
+      "year": 2024,
+      "title": "Advancing construction site workforce safety monitoring through BIM and computer vision integration",
+      "venue": "Automation in Construction",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch4",
+      "doi": "10.1016/j.autcon.2022.104252",
+      "authors": "Wu, S. et al.",
+      "year": 2022,
+      "title": "Real-time mixed reality-based visual warning for construction workforce safety",
+      "venue": "Automation in Construction",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch5",
+      "doi": "10.3390/s22207953",
+      "authors": "Kim, H. et al.",
+      "year": 2022,
+      "title": "Multispectral Benchmark Dataset and Baseline for Forklift Collision Avoidance",
+      "venue": "Sensors",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch5",
+      "doi": "10.3390/s24051405",
+      "authors": "Moldovan, C. et al.",
+      "year": 2024,
+      "title": "Advancing Digital Twin-Based Collision Avoidance: A Comprehensive Analysis of Communication Networks for Safety-Critical Applications in Industry 4.0",
+      "venue": "Sensors",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch6",
+      "doi": "10.1016/j.ssci.2024.106598",
+      "authors": "Cagno, E. et al.",
+      "year": 2024,
+      "title": "Digital solutions for workplace safety: An empirical study on their adoption in Italian metalworking SMEs",
+      "venue": "Safety Science",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch6",
+      "doi": "10.1093/annweh/wxae057",
+      "authors": "Mueller, W. et al.",
+      "year": 2024,
+      "title": "Worker perspectives on improving occupational health and safety using wearable sensors: a cross-sectional survey",
+      "venue": "Annals of Work Exposures and Health",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch7",
+      "doi": "10.3389/fhumd.2024.1473893",
+      "authors": "Muhl, E.",
+      "year": 2024,
+      "title": "The challenge of wearable neurodevices for workplace monitoring: an EU legal perspective",
+      "venue": "Frontiers in Human Dynamics",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch7",
+      "doi": "10.3390/s22239376",
+      "authors": "Jiang, J. et al.",
+      "year": 2022,
+      "title": "Effect of Face Blurring on Human Pose Estimation: Ensuring Subject Privacy for Medical and Occupational Health Applications",
+      "venue": "Sensors",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch8",
+      "doi": "10.1016/j.autcon.2025.106510",
+      "authors": "Kim, T. et al.",
+      "year": 2025,
+      "title": "Optimizing large vision-language models for context-aware construction safety assessment",
+      "venue": "Automation in Construction",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch8",
+      "doi": "10.1108/ECAM-08-2024-1143",
+      "authors": "Oral, M. et al.",
+      "year": 2026,
+      "title": "Usability of large language models for building construction safety risk assessment",
+      "venue": "Engineering, Construction and Architectural Management",
+      "status": "VERIFIED_CROSSREF"
+    },
+    {
+      "chapter": "Ch8",
+      "doi": "10.1007/978-981-96-8769-5_29",
+      "authors": "Speiser, K. et al.",
+      "year": 2025,
+      "title": "Risk Assessment for Construction Safety with Retrieval-Augmented Generation and Agentic Artificial Intelligence",
+      "venue": "Lecture Notes in Civil Engineering",
+      "status": "VERIFIED_CROSSREF"
+    }
+  ],
+  "failed": []
+}
